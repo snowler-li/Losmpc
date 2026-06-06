@@ -1,0 +1,2 @@
+max_abs_ey,mean_abs_ey,rmse_ey,max_abs_psiErr,mean_abs_psiErr,mean_abs_dtau_u,mean_abs_dtau_r,mean_control_delta,finalDist,arriveDist,reachedGoal
+7.633107669,3.012495964,3.403234589,2.528773245,0.4149725703,2.475182482,0.1457134679,2.519377651,6.40400518,6.5,1

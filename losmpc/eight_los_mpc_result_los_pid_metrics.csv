@@ -1,0 +1,2 @@
+max_abs_ey,mean_abs_ey,rmse_ey,p95_abs_ey,max_track_deviation,max_curve_abs_ey,max_abs_psiErr,mean_abs_psiErr,mean_abs_dtau_u,mean_abs_dtau_r,mean_control_delta,finalDist,arriveDist,reachedGoal,completionRatio,completeOneLap,successFlag,completionTime,max_abs_tau_u,max_abs_tau_r,max_abs_r,stopReason
+0.7171950307,0.3430693854,0.4163858733,0.6929995718,0.7171950307,0.7171950307,0.07871963972,0.03107358324,0.0004180561688,0.001543720827,0.001936843737,0.9273045824,0.75,1,0.995,1,1,479.3,3.109726791,0.06839928673,0.04369172483,complete lap
